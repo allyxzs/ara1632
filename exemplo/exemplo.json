@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Morning",
+      "group": "reading",
+      "temp_c": 18,
+      "pressure_hpa": 1018,
+      "humidity_pct": 62
+    },
+    {
+      "name": "Midday",
+      "group": "reading",
+      "temp_c": 24,
+      "pressure_hpa": 1015,
+      "humidity_pct": 48
+    },
+    {
+      "name": "Afternoon",
+      "group": "reading",
+      "temp_c": 27,
+      "pressure_hpa": 1010,
+      "humidity_pct": 41
+    },
+    {
+      "name": "Evening",
+      "group": "reading",
+      "temp_c": 21,
+      "pressure_hpa": 1006,
+      "humidity_pct": 55
+    },
+    {
+      "name": "Night",
+      "group": "reading",
+      "temp_c": 17,
+      "pressure_hpa": 1002,
+      "humidity_pct": 68
+    }
+  ]
+}
